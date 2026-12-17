@@ -1,4 +1,4 @@
-FROM node:26.12.1-trixie-slim as builder
+FROM node:26.15.1-trixie-slim as builder
 
 # create root application folder
 WORKDIR /app
@@ -14,7 +14,7 @@ ENV NODE_ENV=$node_env
 
 RUN pnpm build
 
-FROM node:26.12.1-trixie-slim
+FROM node:26.15.1-trixie-slim
 
 WORKDIR /app
 
