@@ -185,8 +185,8 @@ importers:
         specifier: 2.3.0-dev.1
         version: 2.3.0-dev.1(typescript@6.0.3)(zod@4.6.7)
       '@chainflip/utils':
-        specifier: 2.3.8
-        version: 2.3.8
+        specifier: 2.3.9
+        version: 2.3.9
       '@date-fns/utc':
         specifier: ^2.1.1
         version: 2.1.1
@@ -425,8 +425,8 @@ packages:
   '@chainflip/utils@2.3.0-dev.4':
     resolution: {integrity: sha512-CFm4D9VXqBPDTkGKijC3ksIKtE5HubK7QM0ZYSdzyqENn5ITNcnDpZu0NnL2D73e+8UeqMNZEZae59EXn8qEng==}
 
-  '@chainflip/utils@2.3.8':
-    resolution: {integrity: sha512-+0sxEvP0yNppFPLOux6G2t0L50L9Yi5K8PZtmiBdJ09zsG+mDKUm7w2UnJw8AH4ujGl74qT2bcjh1zbc9NPwGA==}
+  '@chainflip/utils@2.3.9':
+    resolution: {integrity: sha512-zYvNcDUiISI2crEhH11UB6RZlOdjxkrNYnb4iKTYUT5+lyQQDvzSt5zIBuxMiu88exHWJWUDV9tp6CFmtJiI6g==}
 
   '@colors/colors@1.6.0':
     resolution: {integrity: sha512-Ir+AOibqzrIsL6ajt3Rz3LskB7OiMVHqltZmspbW/TJuTVuyOMirVqAkjfY6JISiLHgyNqicAC8AyHHGzNd/dA==}
@@ -4066,7 +4066,7 @@ snapshots:
       bignumber.js: 11.1.5
       date-fns: 4.4.0
 
-  '@chainflip/utils@2.3.8':
+  '@chainflip/utils@2.3.9':
     dependencies:
       '@date-fns/utc': 2.1.1
       '@noble/hashes': 2.4.0
