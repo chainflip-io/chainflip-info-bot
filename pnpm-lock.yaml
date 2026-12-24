@@ -182,8 +182,8 @@ importers:
         specifier: ^9.10.1
         version: 9.14.0(bullmq@6.7.10(ioredis@5.11.1(supports-color@7.2.0)))(typescript@6.0.3)
       '@chainflip/delegation':
-        specifier: 2.3.0-dev.1
-        version: 2.3.0-dev.1(typescript@6.0.3)(zod@4.6.7)
+        specifier: 2.3.2
+        version: 2.3.2(typescript@6.0.3)(zod@4.6.7)
       '@chainflip/utils':
         specifier: 2.3.10
         version: 2.3.10
@@ -410,8 +410,8 @@ packages:
   '@bull-board/ui@9.14.0':
     resolution: {integrity: sha512-9ipMKMSeYWlqQBnrrxXGkWjNZk/Rj3ALTrrPuHHOldPw975Br2D8TFCGF/rU0Jgw2qgB+jc1vOkRFjXLhZti1A==}
 
-  '@chainflip/delegation@2.3.0-dev.1':
-    resolution: {integrity: sha512-x01xWU7/AGRvB84tiMGWbhEIzBAvboU1rmfVfe5EmpjTGp32aRTZ60wBtzYexm6HXa44UYaC7IDSnevs6ruDTQ==}
+  '@chainflip/delegation@2.3.2':
+    resolution: {integrity: sha512-V6RTAVpK1xIoZfoxpmOEF5+Be06Y5GpsrXwqs4xJaNJqu1ler3XnppEpR1r/1iPflftrnkO7wXbRjvgSLnddGw==}
 
   '@chainflip/eslint-config@1.0.7':
     resolution: {integrity: sha512-JoEeiqsnpN6lUC97c6sf88mbo9W+BzWIm/Wq0Mj9DjFkl5neLKh+xOSzT0E755+ZiWPy4v9LPOl8gpAtx6wGwQ==}
@@ -422,11 +422,11 @@ packages:
       globals: ^15.11.0
       typescript-eslint: ^8.10.0
 
-  '@chainflip/utils@2.3.0-dev.4':
-    resolution: {integrity: sha512-CFm4D9VXqBPDTkGKijC3ksIKtE5HubK7QM0ZYSdzyqENn5ITNcnDpZu0NnL2D73e+8UeqMNZEZae59EXn8qEng==}
-
   '@chainflip/utils@2.3.10':
     resolution: {integrity: sha512-Y5GFwVU187Er4KQQbIGU+xujKaBn50wTVNsxrDj8eJ4Ev/AORRVnAnk6EU/Zg5tiyGajRi6vfOrk+ZFxHntwyg==}
+
+  '@chainflip/utils@2.3.3':
+    resolution: {integrity: sha512-Syz0In/6b3CTni/8UHcFI5vtx7+PJinvRo30/BuhW+PeVmk4JT9exrhG4zqhVGYbihuhbwU0v8TSy14l4gMR8g==}
 
   '@colors/colors@1.6.0':
     resolution: {integrity: sha512-Ir+AOibqzrIsL6ajt3Rz3LskB7OiMVHqltZmspbW/TJuTVuyOMirVqAkjfY6JISiLHgyNqicAC8AyHHGzNd/dA==}
@@ -4039,9 +4039,9 @@ snapshots:
       - bullmq
       - typescript
 
-  '@chainflip/delegation@2.3.0-dev.1(typescript@6.0.3)(zod@4.6.7)':
+  '@chainflip/delegation@2.3.2(typescript@6.0.3)(zod@4.6.7)':
     dependencies:
-      '@chainflip/utils': 2.3.0-dev.4
+      '@chainflip/utils': 2.3.3
       scale-ts: 1.6.1
       viem: 2.58.8(typescript@6.0.3)(zod@4.6.7)
     transitivePeerDependencies:
@@ -4059,14 +4059,14 @@ snapshots:
       globals: 17.15.0
       typescript-eslint: 8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
 
-  '@chainflip/utils@2.3.0-dev.4':
+  '@chainflip/utils@2.3.10':
     dependencies:
       '@date-fns/utc': 2.1.1
       '@noble/hashes': 2.4.0
       bignumber.js: 11.1.5
       date-fns: 4.4.0
 
-  '@chainflip/utils@2.3.10':
+  '@chainflip/utils@2.3.3':
     dependencies:
       '@date-fns/utc': 2.1.1
       '@noble/hashes': 2.4.0
